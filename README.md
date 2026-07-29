@@ -1,5 +1,6 @@
 Ayush Shakya: BCA student building a career in Cybersecurity | Learning Linux, Networking, Python & Cybersecurity Fundamentals 🔐
-Ayush Shakya: # 👋 Hi, I'm Ayush Shakya
+Ayush Shakya:
+# 👋 Hi, I'm Ayush Shakya
 
 🎓 BCA Student | 🔐 Cybersecurity Learner
 
